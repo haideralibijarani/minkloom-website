@@ -14,8 +14,6 @@ export const metadata: Metadata = {
     "WhatsApp operations",
     "task management",
     "MinkLoom",
-    "HomeOps",
-    "BizOps",
     "household management",
     "business operations",
   ],

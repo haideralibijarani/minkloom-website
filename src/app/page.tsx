@@ -21,15 +21,7 @@ export default function Home() {
             channels they already use.
           </p>
           <div className="hero-actions">
-            <a
-              href="https://homeops-three.vercel.app/signup"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Get Started with MinkOps &rarr;
-            </a>
-            <a href="#about" className="btn btn-outline">
+            <a href="#about" className="btn btn-primary">
               Learn More
             </a>
           </div>
@@ -90,71 +82,6 @@ export default function Home() {
                   communication removes barriers.
                 </p>
               </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* PRODUCT */}
-      <section className="product" id="product">
-        <div className="container">
-          <FadeIn>
-            <div className="section-label">Our Product</div>
-            <div className="section-title">MinkOps</div>
-            <p className="section-text">
-              A WhatsApp-based AI operations management platform. Coordinate
-              people, assign tasks, and manage operations through intelligent
-              conversations.
-            </p>
-          </FadeIn>
-          <FadeIn>
-            <div className="product-cards">
-              <div className="product-card">
-                <span className="product-card-tag tag-home">For Families</span>
-                <h3>HomeOps</h3>
-                <p>
-                  Household operations management. Coordinate staff and family
-                  members through WhatsApp with AI-powered intelligence.
-                </p>
-                <ul>
-                  <li>AI task assignment &amp; tracking</li>
-                  <li>Smart reminders &amp; follow-ups</li>
-                  <li>Voice note processing in 59 languages</li>
-                  <li>Staff coordination &amp; scheduling</li>
-                </ul>
-              </div>
-              <div className="product-card">
-                <span className="product-card-tag tag-biz">For Business</span>
-                <h3>BizOps</h3>
-                <p>
-                  Business operations management. Small and medium businesses
-                  coordinate employees and operations through the same powerful
-                  platform.
-                </p>
-                <ul>
-                  <li>Employee task management</li>
-                  <li>Operational workflow automation</li>
-                  <li>Multi-team coordination</li>
-                  <li>Performance tracking &amp; reporting</li>
-                </ul>
-              </div>
-            </div>
-          </FadeIn>
-          <FadeIn>
-            <div className="pricing-note">
-              <p>
-                Monthly subscriptions from{" "}
-                <strong>$49 to $179/month</strong> depending on team size and
-                usage. Payments processed securely through Stripe.
-              </p>
-              <a
-                href="https://homeops-three.vercel.app/signup"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-accent"
-              >
-                Sign Up &rarr;
-              </a>
             </div>
           </FadeIn>
         </div>

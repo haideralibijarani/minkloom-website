@@ -6,11 +6,11 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of Service for MinkLoom Ltd and its products including MinkOps, HomeOps, and BizOps.",
+    "Terms of Service for MinkLoom Ltd and its products and services.",
   openGraph: {
     title: "Terms of Service | MinkLoom Ltd",
     description:
-      "Terms of Service for MinkLoom Ltd and its products including MinkOps, HomeOps, and BizOps.",
+      "Terms of Service for MinkLoom Ltd and its products and services.",
   },
 };
 
@@ -35,16 +35,15 @@ export default function TermsPage() {
           W1W 5PF, United Kingdom.
         </p>
         <p>
-          By accessing or using our services, including MinkOps and any related
-          products, you agree to be bound by these Terms.
+          By accessing or using our services, you agree to be bound by these
+          Terms.
         </p>
 
         <h2>2. Services</h2>
         <p>
           MinkLoom provides AI-powered software-as-a-service products for
-          operations management. Our current product, MinkOps, includes HomeOps
-          (household management) and BizOps (business operations management),
-          delivered through WhatsApp and other communication platforms.
+          operations management, delivered through WhatsApp and other
+          communication platforms.
         </p>
 
         <h2>3. Subscriptions &amp; Payments</h2>

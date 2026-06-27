@@ -9,7 +9,6 @@ export default function Navbar() {
         </Link>
         <div className="nav-links">
           <Link href="/#about">About</Link>
-          <Link href="/#product">Product</Link>
           <Link href="/#founder">Founder</Link>
           <Link href="/#company">Company</Link>
           <Link href="/#contact">Contact</Link>
