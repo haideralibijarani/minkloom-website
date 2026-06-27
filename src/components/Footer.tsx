@@ -2,14 +2,13 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer>
-      <div className="footer-inner">
-        <p>&copy; 2025 MinkLoom Ltd. All rights reserved. Company No. 17059830</p>
-        <div className="footer-links">
-          <Link href="/terms">Terms of Service</Link>
-          <Link href="/privacy">Privacy Policy</Link>
-        </div>
-      </div>
+    <footer className="wrap">
+      <span className="brand">MinkLoom Ltd</span>
+      <span>Applied AI Studio · Company No. 17059830</span>
+      <span className="foot-links">
+        <Link href="/terms">Terms</Link>
+        <Link href="/privacy">Privacy</Link>
+      </span>
     </footer>
   );
 }

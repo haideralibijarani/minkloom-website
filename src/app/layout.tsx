@@ -3,19 +3,20 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "MinkLoom Ltd — AI, Automation & SaaS",
-    template: "%s | MinkLoom Ltd",
+    default: "MinkLoom — Applied AI Studio",
+    template: "%s | MinkLoom",
   },
   description:
-    "MinkLoom builds intelligent software that automates how families and businesses coordinate people, tasks, and operations — through the channels they already use.",
+    "MinkLoom is an applied AI studio. We weave AI into how your business actually runs — agents, automations, and operational products built and deployed as working systems, not demos.",
   keywords: [
+    "applied AI studio",
+    "AI agents",
     "AI automation",
-    "SaaS",
-    "WhatsApp operations",
-    "task management",
+    "operational AI",
     "MinkLoom",
-    "household management",
-    "business operations",
+    "AI products",
+    "business automation",
+    "AI systems",
   ],
   authors: [{ name: "Mir Haider Ali Bijarani" }],
   creator: "MinkLoom Ltd",
@@ -25,16 +26,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     url: "https://minkloom.com",
-    siteName: "MinkLoom Ltd",
-    title: "MinkLoom Ltd — AI, Automation & SaaS",
+    siteName: "MinkLoom",
+    title: "MinkLoom — Applied AI Studio",
     description:
-      "MinkLoom builds intelligent software that automates how families and businesses coordinate people, tasks, and operations — through the channels they already use.",
+      "We weave AI into how your business actually runs — agents, automations, and operational products built and deployed as working systems, not demos.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MinkLoom Ltd — AI, Automation & SaaS",
+    title: "MinkLoom — Applied AI Studio",
     description:
-      "AI-powered automation for operations. Coordinate people, tasks, and operations through WhatsApp.",
+      "We weave AI into how your business actually runs. Agents, automations, and operational products — built as working systems, not demos.",
     creator: "@haiderbijarani",
   },
   robots: {
@@ -58,7 +59,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap"
           rel="stylesheet"
         />
       </head>
